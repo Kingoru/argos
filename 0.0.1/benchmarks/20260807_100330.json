@@ -1,0 +1,12 @@
+{
+    "date": "2026-08-07T10:03:30.194380",
+    "model": "qwen3-coder:30b",
+    "prompt": "Escribe una función PHP que calcule el factorial.",
+    "response": "Claro, aquí tienes una función en **PHP** que calcula el **factorial** de un número:\n\n```php\nfunction factorial($n) {\n    if ($n < 0) {\n        return \"El factorial no está definido para números negativos.\";\n    }\n    \n    if ($n == 0 || $n == 1) {\n        return 1;\n    }\n\n    $resultado = 1;\n    for ($i = 2; $i <= $n; $i++) {\n        $resultado *= $i;\n    }\n\n    return $resultado;\n}\n\n// Ejemplo de uso:\necho factorial(5); // Salida: 120\n```\n\n### Explicación:\n\n- La función verifica si el número es negativo, ya que el factorial no está definido para números negativos.\n- Si el número es `0` o `1`, devuelve `1`.\n- Luego, usa un bucle `for` para multiplicar todos los números desde `2` hasta `$n`.\n\n### Versión recursiva (opcional):\n\nTambién puedes hacerlo de forma recursiva:\n\n```php\nfunction factorialRecursivo($n) {\n    if ($n < 0) {\n        return \"El factorial no está definido para números negativos.\";\n    }\n    \n    if ($n == 0 || $n == 1) {\n        return 1;\n    }\n\n    return $n * factorialRecursivo($n - 1);\n}\n\n// Ejemplo de uso:\necho factorialRecursivo(5); // Salida: 120\n```\n\n¿Quieres que sea una función más robusta o con manejo de errores adicionales?",
+    "eval_count": 353,
+    "eval_duration_ns": 23873147000,
+    "prompt_eval_count": 19,
+    "prompt_eval_duration_ns": 818684000,
+    "total_duration_ns": 38626364700,
+    "wall_time_sec": 38.631
+}
